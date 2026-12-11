@@ -130,7 +130,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenCV }) => {
             </h2>
 
             <p>
-              I am a Machine Learning researcher with an MSc in Data Science from the{' '}
+              My academic background is in Data Science and Computer Science, with experience in machine learning, deep learning, generative AI, feature selection, and optimization. I hold an MSc in Data Science from the{' '}
               <a
                 href="https://www.gre.ac.uk/"
                 target="_blank"
@@ -157,7 +157,16 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenCV }) => {
               >
                 North South University
               </a>
-              , I also contributed to an IEEE-published undergraduate research project on rice leaf disease detection, supervised by{' '}
+              , I also contributed to an IEEE-published undergraduate research project titled{' '}
+              <a
+                href="https://ieeexplore.ieee.org/document/9068096/"
+                target="_blank"
+                rel="noreferrer noopener"
+                className="text-cyan-700 hover:text-cyan-900 hover:underline font-medium"
+              >
+                Rice Leaf Disease Detection using Machine Learning Techniques
+              </a>
+              , supervised by{' '}
               <a
                 href="https://ece.northsouth.edu/people/dr-sifat-momen/"
                 target="_blank"
@@ -166,15 +175,18 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenCV }) => {
               >
                 Dr. Sifat Momen
               </a>
-              .
+              . My experience in machine learning, feature selection, optimization and LLM based applications has broadened my interest in robust, multimodal and reliable AI.
             </p>
 
             <p>
-              My work spans machine learning, deep learning and generative AI, including image generation using GAN, network traffic prediction, network intrusion detection and LLM based applications. These experiences have shaped my interests in representation learning, transfer learning, large language models, multimodal learning and optimization.
-            </p>
-
-            <p>
-              <strong className="font-semibold text-stone-950">Current Interests:</strong> I am interested in pursuing doctoral research on developing intelligent systems that can learn effectively from complex, high-dimensional, and multimodal data, with growing interests in deep learning, representation learning, foundation models, and multimodal AI.
+              <span className="inline-flex items-center gap-1.5 mr-1 align-baseline">
+                <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                </span>
+                <strong className="font-semibold text-stone-950">Current Interests:</strong>
+              </span>
+              I am interested in pursuing my doctoral research in the direction of robust learning, conflict-aware reasoning across modalities, representation learning and secure foundation models.
             </p>
           </div>
 

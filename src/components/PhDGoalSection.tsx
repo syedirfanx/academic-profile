@@ -13,10 +13,6 @@ export const PhDGoalSection: React.FC = () => {
         </div>
 
         <div className="space-y-6 text-stone-900 leading-relaxed max-w-4xl">
-          <p className="text-[15px] sm:text-[16px]">
-            My research interests span <strong className="font-semibold text-stone-950">machine learning, deep learning, representation learning, large language models, multimodal AI, and optimization</strong>, with a focus on learning from complex and high-dimensional data.
-          </p>
-
           {/* Research Themes */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 pt-1">
             {PROFILE_DATA.researchThemes.map((theme) => (
@@ -34,10 +30,6 @@ export const PhDGoalSection: React.FC = () => {
               </div>
             ))}
           </div>
-
-          <p className="text-[15px] sm:text-[16px]">
-            I am particularly interested in developing <strong className="font-semibold text-stone-950">robust, transferable, and efficient learning systems</strong> and exploring how representations, foundation models, and multimodal information can be effectively combined.
-          </p>
         </div>
 
       </div>

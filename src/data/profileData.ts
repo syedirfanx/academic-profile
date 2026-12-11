@@ -98,22 +98,28 @@ export const PROFILE_DATA = {
 
   researchThemes: [
     {
-      title: "Learning & Representation",
-      category: "Theoretical & Applied ML",
-      description: "How representations can capture essential structure, handle high dimensionality, and transfer robustly across domains.",
-      topics: ["Machine Learning", "Deep Learning", "Representation Learning", "Transfer Learning"]
+      title: "Robust Multimodal Learning",
+      category: "Reliability & Fusion",
+      description: "Developing multimodal systems that remain reliable under missing modalities, noisy data, and uncertainty.",
+      topics: ["Missing Modalities", "Noisy Multimodal Data", "Multimodal Fusion", "Modality Reliability Estimation", "Uncertainty Quantification", "Modality Imbalance", "Quality-Aware Fusion"]
     },
     {
-      title: "Foundation & Multimodal AI",
-      category: "Language & Cross-Modal Systems",
-      description: "How diverse modalities (text, visual, structured data) can be synergistically aligned, grounded, and reliably reasoned over.",
-      topics: ["Large Language Models", "Multimodal Learning", "Natural Language Processing", "Contextual Grounding"]
+      title: "Conflict-Aware Multimodal Reasoning",
+      category: "Evidence & Grounding",
+      description: "Integrating cross-modal evidence while accounting for modality bias, source reliability, and conflicting signals.",
+      topics: ["Cross-Modal Reasoning", "Modality Conflict", "Cross-Modal Contradiction / Inconsistency Detection", "Evidential Fusion", "Modality Bias"]
     },
     {
-      title: "Data & Optimization",
-      category: "Algorithms & Search",
-      description: "How intelligent search strategies and feature selection can improve sample efficiency and generalization on complex feature spaces.",
-      topics: ["High-Dimensional Data", "Feature Selection", "Swarm Intelligence", "Optimization"]
+      title: "Multimodal Representations & Foundation Models",
+      category: "Alignment & Adaptation",
+      description: "Learning and aligning representations across modalities in foundation and large language models over time.",
+      topics: ["Representation Learning", "Cross-Modal Alignment", "Multimodal Large Language Models (MLLMs)", "Multimodal Continual Learning", "Vision-Language Models"]
+    },
+    {
+      title: "Secure & Privacy-Preserving AI",
+      category: "Trustworthy & Safe AI",
+      description: "Ensuring adversarial robustness, multimodal security, and privacy preservation in distributed learning systems.",
+      topics: ["Adversarial Robustness", "MLLM Security (Adversarial, Backdoor, Jailbreak Attacks)", "Privacy-Preserving Machine Learning", "Federated Learning", "Differential Privacy"]
     }
   ],
 
@@ -461,21 +467,21 @@ export const PROFILE_DATA = {
       role: "Charter Member",
       year: "2017",
       theme: "Communication & Collaboration",
-      description: "Participated in weekly impromptu and prepared speech evaluations, active listening, and constructive peer critique sessions. Built foundational skills in clear, disciplined oral articulation."
+      description: "Actively participated in regular club meetings and served on the meeting evaluation team, providing constructive feedback on impromptu speeches. Developed skills in public speaking, critical listening, speech evaluation and effective communication."
     },
     {
       title: "North South University Problem Solvers",
       role: "Member",
       year: "2016 – 2017",
       theme: "Algorithmic Problem Solving",
-      description: "Engaged in competitive programming workshops, algorithmic problem breakdown, data structure implementations, and mathematical problem-solving drills."
+      description: "Engaged in workshops of competitive programming, data structure and mathematical problem solving."
     },
     {
       title: "North South University ECE Department Community",
       role: "Volunteer Coordinator",
       year: "2017 – 2018",
       theme: "Community & Planning",
-      description: "Coordinated an extensive department-wide Iftar gathering, managing volunteer teams, food distribution logistics, and attendee scheduling across hundreds of university peers and faculty members."
+      description: "Coordinated an extensive department Iftar gathering, managing volunteer teams, food distribution logistics and attendee scheduling across hundreds of university peers and faculty members."
     }
   ],
 
