@@ -100,7 +100,7 @@ export function generateCVPdf() {
   doc.setFont('times', 'normal');
   doc.setFontSize(9.5);
   doc.setTextColor(30, 30, 30);
-  const profileSummary = "MSc Data Science graduate with research experience in feature selection, swarm intelligence and machine learning. My master's dissertation investigated Particle Swarm Optimization (PSO) and Dispersive Flies Optimization (DFO) for feature selection in high dimensional dataset. I have also contributed to peer-reviewed IEEE research on machine learning based rice leaf disease detection and developed projects involving predictive modelling, generative deep learning, network analytics and LLM-based applications. I am interested in doctoral research at the intersection of machine learning, optimization, data-centric AI, and intelligent systems.";
+  const profileSummary = "MSc Data Science graduate with research experience in feature selection, swarm intelligence and machine learning. My master's dissertation investigated Particle Swarm Optimization (PSO) and Dispersive Flies Optimization (DFO) for feature selection in high dimensional dataset. I have also contributed to peer-reviewed IEEE research on machine learning based rice leaf disease detection and developed projects involving predictive modelling, generative deep learning, network analytics and LLM-based applications. I am interested in pursuing doctoral research in robust, trustworthy and reliable AI.";
   const summaryLines = doc.splitTextToSize(profileSummary, contentWidth);
   checkPageBreak(summaryLines.length * lineSpacing + 6);
   for (const line of summaryLines) {
@@ -109,7 +109,7 @@ export function generateCVPdf() {
   }
   y += 3;
 
-  const interestsText = "Machine Learning, Deep Learning, Generative AI and LLMs, Feature Selection, Optimization, Reinforcement Learning, Data Mining.";
+  const interestsText = "Trustworthy AI · Robust Multimodal Learning · Conflict-Aware Reasoning · Multimodal Representations and Foundation Models · Privacy-Preserving AI";
   doc.setFont('times', 'bold');
   const interestsPrefix = "Research Interests: ";
   const pWidth = doc.getTextWidth(interestsPrefix);

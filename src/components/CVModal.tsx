@@ -121,10 +121,10 @@ export const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
               Research Profile
             </h2>
             <p className="text-stone-800 text-xs sm:text-sm leading-relaxed text-justify">
-              MSc Data Science graduate with research experience in feature selection, swarm intelligence and machine learning. My master's dissertation investigated Particle Swarm Optimization (PSO) and Dispersive Flies Optimization (DFO) for feature selection in high dimensional dataset. I have also contributed to peer-reviewed IEEE research on machine learning based rice leaf disease detection and developed projects involving predictive modelling, generative deep learning, network analytics and LLM-based applications. I am interested in doctoral research at the intersection of machine learning, optimization, data-centric AI, and intelligent systems.
+              MSc Data Science graduate with research experience in feature selection, swarm intelligence and machine learning. My master's dissertation investigated Particle Swarm Optimization (PSO) and Dispersive Flies Optimization (DFO) for feature selection in high dimensional dataset. I have also contributed to peer-reviewed IEEE research on machine learning based rice leaf disease detection and developed projects involving predictive modelling, generative deep learning, network analytics and LLM-based applications. I am interested in pursuing doctoral research in robust, trustworthy and reliable AI.
             </p>
             <p className="text-xs sm:text-sm text-stone-800 pt-0.5">
-              <strong className="font-semibold text-stone-950">Research Interests:</strong> Machine Learning, Deep Learning, Generative AI and LLMs, Feature Selection, Optimization, Reinforcement Learning, Data Mining.
+              <strong className="font-semibold text-stone-950">Research Interests:</strong> Trustworthy AI · Robust Multimodal Learning · Conflict-Aware Reasoning · Multimodal Representations and Foundation Models · Privacy-Preserving AI
             </p>
           </section>
 
