@@ -14,18 +14,21 @@ export const PhDGoalSection: React.FC = () => {
 
         <div className="space-y-6 text-stone-900 leading-relaxed max-w-4xl">
           {/* Research Themes */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 pt-1">
-            {PROFILE_DATA.researchThemes.map((theme) => (
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-1">
+            {PROFILE_DATA.researchThemes.map((theme, index) => (
               <div 
                 key={theme.title}
                 className="border-t-2 border-stone-800 pt-2.5 space-y-1.5"
               >
                 <h3 className="text-base font-editorial font-semibold text-stone-950">
+                  <span className="font-mono text-sm font-medium text-stone-500 mr-2">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
                   {theme.title}
                 </h3>
 
                 <div className="text-sm sm:text-[15px] text-stone-900 font-normal leading-relaxed">
-                  {theme.topics.join(' · ')}
+                  {theme.description}
                 </div>
               </div>
             ))}

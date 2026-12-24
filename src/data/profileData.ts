@@ -81,7 +81,7 @@ export const PROFILE_DATA = {
     {
       degree: "MSc in Data Science",
       institution: "University of Greenwich, London",
-      period: "January 2022 – April 2023",
+      period: "January 2022 – May 2023",
       dissertationTitle: "Feature Selection using Swarm Intelligence and Dispersive Flies Optimization",
       focus: "High-dimensional learning, metaheuristic swarm optimization (PSO & DFO), dimensionality reduction, applied machine learning.",
       highlights: "Conducted extensive empirical benchmark experiments on high-dimensional feature spaces with up to 2,400 features."
@@ -100,26 +100,26 @@ export const PROFILE_DATA = {
     {
       title: "Robust Multimodal Learning",
       category: "Reliability & Fusion",
-      description: "Developing multimodal systems that remain reliable under missing modalities, noisy data, and uncertainty.",
-      topics: ["Missing Modalities", "Noisy Multimodal Data", "Multimodal Fusion", "Modality Reliability Estimation", "Uncertainty Quantification", "Modality Imbalance", "Quality-Aware Fusion"]
+      description: "Reliability-aware fusion under missing and corrupted modalities",
+      topics: ["Missing Modalities", "Modality Reliability Estimation", "Uncertainty Quantification"]
     },
     {
-      title: "Conflict-Aware Multimodal Reasoning",
+      title: "Conflict-Aware Reasoning",
       category: "Evidence & Grounding",
-      description: "Integrating cross-modal evidence while accounting for modality bias, source reliability, and conflicting signals.",
-      topics: ["Cross-Modal Reasoning", "Modality Conflict", "Cross-Modal Contradiction / Inconsistency Detection", "Evidential Fusion", "Modality Bias"]
+      description: "Detecting and resolving cross-modal contradiction in MLLMs",
+      topics: ["Cross-Modal Reasoning", "Cross-Modal Contradiction / Inconsistency Detection", "Evidential Fusion"]
     },
     {
-      title: "Multimodal Representations & Foundation Models",
+      title: "Representations & Foundation Models",
       category: "Alignment & Adaptation",
-      description: "Learning and aligning representations across modalities in foundation and large language models over time.",
-      topics: ["Representation Learning", "Cross-Modal Alignment", "Multimodal Large Language Models (MLLMs)", "Multimodal Continual Learning", "Vision-Language Models"]
+      description: "Cross-modal alignment and vision-centric evaluation of MLLMs",
+      topics: ["Representation Learning", "Cross-Modal Alignment", "Multimodal Large Language Models (MLLMs)"]
     },
     {
       title: "Secure & Privacy-Preserving AI",
       category: "Trustworthy & Safe AI",
-      description: "Ensuring adversarial robustness, multimodal security, and privacy preservation in distributed learning systems.",
-      topics: ["Adversarial Robustness", "MLLM Security (Adversarial, Backdoor, Jailbreak Attacks)", "Privacy-Preserving Machine Learning", "Federated Learning", "Differential Privacy"]
+      description: "Adversarial robustness and jailbreak defense for MLLMs",
+      topics: ["Adversarial Robustness", "MLLM Security (Adversarial, Backdoor & Jailbreak Attacks)", "Privacy-Preserving Machine Learning"]
     }
   ],
 
@@ -428,7 +428,7 @@ export const PROFILE_DATA = {
       organization: "",
       location: "Dhaka, Bangladesh",
       period: "May 2023 – Present",
-      description: "Developing and experimenting with self-directed research projects involving generative AI, deep learning architectures, low-resource NLP pipelines, and network telemetry analysis.",
+      description: "Working on independent projects to explore and apply machine learning, deep learning, generative AI, NLP, and network data analysis.",
       bullets: [
         "Designed and published exploratory AI pipelines including StarPals AI and Lifestyle OS.",
         "Benchmarked feature importance and anomaly detection models on high-dimensional network flow data.",
@@ -440,7 +440,7 @@ export const PROFILE_DATA = {
       organization: "Swift71",
       location: "Dhaka, Bangladesh",
       period: "November 2020 – November 2021",
-      description: "Engineered scalable client applications using Flutter for e-commerce and retail platforms, collaborating with cross-functional product and backend teams.",
+      description: "Developed Flutter applications for e-commerce and retail platforms, working on frontend development and collaborating with product and backend teams.",
       bullets: [
         "Implemented high-performance mobile UI architectures, state management, and real-time API integrations.",
         "Collaborated with backend engineers to optimize data transmission payloads and client-side caching.",
@@ -452,7 +452,7 @@ export const PROFILE_DATA = {
       organization: "Codephilics",
       location: "Dhaka, Bangladesh",
       period: "March 2020 – October 2020",
-      description: "Applied computer vision and machine learning models to practical document recognition and real-time safety inspection challenges.",
+      description: "Worked on machine learning and computer vision projects, including Bengali document recognition, face mask detection, and web-based data collection.",
       bullets: [
         "Trained and deployed CNN-based face-mask detection models for real-time video streams.",
         "Developed Bengali National Identity (NID) document OCR parsing workflows.",

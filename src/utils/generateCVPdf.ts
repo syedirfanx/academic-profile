@@ -133,7 +133,7 @@ export function generateCVPdf() {
   doc.text('MSc Data Science', marginX, y);
   doc.setFont('times', 'normal');
   doc.text(', University of Greenwich, London', marginX + doc.getTextWidth('MSc Data Science'), y);
-  doc.text('Jan 2022 – Apr 2023', pageWidth - marginX, y, { align: 'right' });
+  doc.text('Jan 2022 – May 2023', pageWidth - marginX, y, { align: 'right' });
   y += lineSpacing + 2;
 
   // BSc

@@ -17,13 +17,13 @@ export const AcademicBackground: React.FC = () => {
               <h3 className="font-editorial font-semibold text-stone-950 text-base sm:text-lg">
                 MSc in Data Science
               </h3>
-              <span className="text-xs text-stone-500">Jan 2022 – Apr 2023</span>
+              <span className="text-xs text-stone-500">Jan 2022 – May 2023</span>
             </div>
             <div className="text-stone-700">
               University of Greenwich, London
             </div>
             <p className="text-xs sm:text-sm text-stone-600 pt-0.5 leading-relaxed">
-              <strong className="text-stone-900">Dissertation:</strong> "Feature Selection using Swarm Intelligence and Dispersive Flies Optimization" (Supervisor: Dr. Mohammed Majid Al-Rifaie).
+              <strong className="text-stone-900">Key Coursework:</strong> Applied Machine Learning, Machine Learning, Big Data, Data Visualisation, Programming Fundamentals for Data Science.
             </p>
           </div>
 
@@ -38,7 +38,7 @@ export const AcademicBackground: React.FC = () => {
               North South University, Dhaka
             </div>
             <p className="text-xs sm:text-sm text-stone-600 pt-0.5 leading-relaxed">
-              <strong className="text-stone-900">Undergraduate Research Publication:</strong> "Rice Leaf Disease Detection using Machine Learning Techniques" (Supervisor: Dr. Sifat Momen).
+              <strong className="text-stone-900">Key Coursework:</strong> Pattern Recognition and Neural Network, Data Structures and Algorithms, Design and Analysis of Algorithms, Discrete Mathematics, Introduction to Linear Algebra, Calculus I &amp; II.
             </p>
           </div>
         </div>

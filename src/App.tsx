@@ -62,9 +62,7 @@ export default function App() {
       </main>
 
       {/* Persistent Clean Footer */}
-      <Footer
-        onNavigate={navigateTo}
-      />
+      <Footer />
 
       {/* Curriculum Vitae Modal */}
       <CVModal

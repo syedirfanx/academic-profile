@@ -23,8 +23,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenCV }) => {
           
           {/* Left Column: Portrait & Personal Details */}
           <div className="md:col-span-4 space-y-4 flex flex-col items-center md:items-start text-center md:text-left">
-            <div className="w-48 sm:w-56 md:w-full max-w-[240px]">
-              <div className="aspect-square rounded-sm border border-stone-300/80 overflow-hidden bg-stone-100 shadow-md shadow-stone-800/15">
+            <div className="w-40 sm:w-44 md:w-full max-w-[190px]">
+              <div className="aspect-[4/5] rounded-sm border border-stone-300/80 overflow-hidden bg-stone-100 shadow-md shadow-stone-800/15">
                 {!imageError ? (
                   <img
                     src={portraitImg}

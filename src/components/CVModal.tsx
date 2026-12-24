@@ -138,7 +138,7 @@ export const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
                 <div>
                   <strong className="font-semibold text-stone-950">MSc Data Science</strong>, University of Greenwich, London
                 </div>
-                <div className="text-xs text-stone-600 font-mono shrink-0">Jan 2022 – Apr 2023</div>
+                <div className="text-xs text-stone-600 font-mono shrink-0">Jan 2022 – May 2023</div>
               </div>
               <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-0.5">
                 <div>
