@@ -218,7 +218,7 @@ export const PROFILE_DATA = {
   selectedProjects: [
     {
       id: "starpals-ai",
-      title: "StarPals AI: Revolutionizing Talent Casting with AI",
+      title: "StarPals AI: Revolutionizing Talent Casting with Artificial Intelligence",
       description: "Built a multimodal AI casting platform using Genkit for script analysis, character extraction, vision-language lookalike detection, and weighted actor-role compatibility scoring.",
       year: "2026",
       context: "Independent",

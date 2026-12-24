@@ -186,7 +186,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenCV }) => {
                 </span>
                 <strong className="font-semibold text-stone-950">Current Interests:</strong>
               </span>
-              I am interested in pursuing my doctoral research in the direction of robust learning, conflict-aware reasoning across modalities, representation learning and secure foundation models.
+              I am interested in pursuing doctoral research in areas such as robust learning, conflict-aware reasoning across modalities, representation learning, or secure foundation models.
             </p>
           </div>
 
